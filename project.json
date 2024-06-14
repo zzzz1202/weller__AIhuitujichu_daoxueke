@@ -1,0 +1,16 @@
+{
+  "name": "AI绘图基础_导学课",
+  "description": "导学课",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/moonlight/schema"
+  },
+  "system": {
+    "name": "Moonlight",
+    "url": "https://cleword.cn/client/moonlight/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/50e84149/jbzgx5cB_GRzHtFCACzeC.webp.png"
+}
