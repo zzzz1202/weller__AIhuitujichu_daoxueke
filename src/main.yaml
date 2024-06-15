@@ -1,5 +1,10 @@
 $schema: Video
 
 视频课程:
-  链接: vod:a07617462a3971ef80a34710b5ba0102
+  链接: 
   默认倍速: 1
+  打开学习工具: https://art.forchange.cn/?picture-type=mj
+  评价: true
+  下一节课程倒计时: false
+
+
